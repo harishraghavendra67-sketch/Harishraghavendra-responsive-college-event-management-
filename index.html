@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Discover, manage, and register for the best events happening on campus with Campusly.">
+  <title>Campusly — Your campus, in the moment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Campusly home"><span class="brand-mark">c</span><span>campusly<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Explore</a><a class="nav-link" href="#events">Events</a><a class="nav-link" href="#about">About</a>
+        <a class="nav-login" href="#events">Log in</a><a class="button button-small" href="#events">Get started <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> YOUR CAMPUS, IN THE MOMENT</div>
+          <h1>Make campus<br>life <span class="highlight">happen.</span></h1>
+          <p class="hero-description">The best memories don't make themselves. Find your people, discover what's on, and be part of something great.</p>
+          <div class="hero-actions"><a class="button" href="#events">Explore events <span aria-hidden="true">→</span></a><a class="text-link" href="#about"><span class="play-icon">▶</span> See how it works</a></div>
+          <div class="social-proof"><div class="avatar-stack"><img src="https://i.pravatar.cc/80?img=47" alt=""><img src="https://i.pravatar.cc/80?img=12" alt=""><img src="https://i.pravatar.cc/80?img=32" alt=""><span>+</span></div><div><strong>2,400+</strong><small>students found their thing</small></div></div>
+        </div>
+        <div class="hero-visual" aria-label="Students enjoying a campus music event">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1100&q=85" alt="A crowd enjoying live music at an outdoor event">
+          <div class="image-shade"></div>
+          <div class="floating-tag"><span class="tag-icon">✦</span><div><strong>Something's happening</strong><small>Every day on campus</small></div></div>
+          <div class="hero-photo-caption"><span>01 / 04</span><span class="caption-line"></span><span>LIVE YOUR CAMPUS STORY</span></div>
+          <div class="scribble" aria-hidden="true">✳</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>GOOD THINGS ARE HAPPENING</span><div class="bottom-rule"></div><span class="scroll-hint">SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <section class="events-section" id="events">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow section-eyebrow">THE CAMPUS CALENDAR</div><h2>Find your <span>next thing.</span></h2></div>
+          <a class="all-events" href="#event-list">View all events <span>↗</span></a>
+        </div>
+        <div class="event-controls">
+          <div class="filter-tabs" role="group" aria-label="Filter events">
+            <button class="filter-button selected" data-filter="all">All events <span>06</span></button><button class="filter-button" data-filter="music">Music</button><button class="filter-button" data-filter="career">Career</button><button class="filter-button" data-filter="community">Community</button>
+          </div>
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="event-search" type="search" placeholder="Search events..." aria-label="Search events"></label>
+        </div>
+        <div class="event-grid" id="event-list">
+          <article class="event-card" data-category="music" data-title="spring sounds live music">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=80" alt="Live band performing on stage"><span class="category-pill pill-music">MUSIC</span><button class="save-button" aria-label="Save Spring Sounds" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>18</strong><span>APR</span></div><div class="event-info"><h3>Spring Sounds</h3><p>Quad Lawn <span>·</span> 6:30 PM</p></div><button class="card-arrow" aria-label="Register for Spring Sounds">↗</button></div>
+          </article>
+          <article class="event-card" data-category="career" data-title="future forward career fair networking">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1517457373958-b7 fan?auto=format&fit=crop&w=800&q=80" alt="Students networking at a professional event"><span class="category-pill pill-career">CAREER</span><button class="save-button" aria-label="Save Future Forward" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>20</strong><span>APR</span></div><div class="event-info"><h3>Future Forward</h3><p>Innovation Hub <span>·</span> 2:00 PM</p></div><button class="card-arrow" aria-label="Register for Future Forward">↗</button></div>
+          </article>
+          <article class="event-card" data-category="community" data-title="good food good mood community">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="A beautifully set table at a community gathering"><span class="category-pill pill-community">COMMUNITY</span><button class="save-button" aria-label="Save Good Food, Good Mood" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>22</strong><span>APR</span></div><div class="event-info"><h3>Good Food, Good Mood</h3><p>Student Center <span>·</span> 5:00 PM</p></div><button class="card-arrow" aria-label="Register for Good Food, Good Mood">↗</button></div>
+          </article>
+          <article class="event-card" data-category="music" data-title="open mic after hours music">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80" alt="Singer performing at an intimate open mic"><span class="category-pill pill-music">MUSIC</span><button class="save-button" aria-label="Save Open Mic: After Hours" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>24</strong><span>APR</span></div><div class="event-info"><h3>Open Mic: After Hours</h3><p>The Underground <span>·</span> 8:00 PM</p></div><button class="card-arrow" aria-label="Register for Open Mic: After Hours">↗</button></div>
+          </article>
+          <article class="event-card" data-category="career" data-title="design your future workshop career">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Collaborative team workshop"><span class="category-pill pill-career">CAREER</span><button class="save-button" aria-label="Save Design Your Future" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>26</strong><span>APR</span></div><div class="event-info"><h3>Design Your Future</h3><p>Design Lab <span>·</span> 11:00 AM</p></div><button class="card-arrow" aria-label="Register for Design Your Future">↗</button></div>
+          </article>
+          <article class="event-card" data-category="community" data-title="green campus day community">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Friends spending time together outdoors"><span class="category-pill pill-community">COMMUNITY</span><button class="save-button" aria-label="Save Green Campus Day" aria-pressed="false">♡</button></div>
+            <div class="card-body"><div class="event-date"><strong>28</strong><span>APR</span></div><div class="event-info"><h3>Green Campus Day</h3><p>Botanical Garden <span>·</span> 10:00 AM</p></div><button class="card-arrow" aria-label="Register for Green Campus Day">↗</button></div>
+          </article>
+        </div>
+        <p class="empty-state" hidden>No events found. Try another search or category.</p>
+        <div class="events-footer"><span>GOOD COMPANY. GREAT PLANS.</span><a href="#home">Back to top ↑</a></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="container about-grid"><div><div class="eyebrow">MADE FOR THE IN-BETWEEN</div><h2>Less scrolling.<br><span>More living.</span></h2></div><div class="about-copy"><p>Campusly brings your campus community together. From the first-week mixer to the show everyone talks about, the next great moment is closer than you think.</p><a class="button button-light" href="#events">Find your next moment <span>→</span></a></div><div class="about-stat"><strong>01</strong><span>Discover what's happening around you.</span></div><div class="about-stat"><strong>02</strong><span>Save a spot and bring your people.</span></div><div class="about-stat"><strong>03</strong><span>Show up. Make it yours.</span></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-wrap"><a class="brand" href="#home"><span class="brand-mark">c</span><span>campusly<span class="brand-dot">.</span></span></a><p>Made for campus life. © <span id="year"></span> Campusly</p><a href="#home">Back to top ↑</a></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
